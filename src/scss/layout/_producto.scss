@@ -1,0 +1,250 @@
+.imagen {
+    position: sticky;
+    /* 1. Lo hace "pegajoso" */
+    top: 20px;
+    /* 2. Distancia desde el borde superior al bajar */
+    align-self: start;
+    /* 3. Evita que se estire al alto de los productos */
+
+    display: flex;
+    width: 40%;
+    height: 450px;
+    background-color: rgb(247, 245, 243);
+    margin-left: 20px;
+    border-radius: 8px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.imagen img {
+    width: 90%;
+    height: 90%;
+}
+
+.tarje-info {
+    padding: 20px;
+    max-width: 650px;
+}
+
+.tarje-info h2 {
+    font-size: 30px;
+    margin: 8px 0;
+}
+
+.m {
+    color: blue;
+}
+
+.tarje-info p {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+p i {
+    color: rgb(230, 230, 1);
+    margin-right: 5px;
+}
+
+p span {
+    font-weight: 400;
+    color: rgb(110, 110, 110);
+}
+
+.precios {
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.precios .iva {
+    font-size: 13px;
+    font-weight: 300;
+    color: rgb(104, 104, 104);
+}
+
+
+.precios p {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.precio-info {
+    display: flex;
+    align-items: flex-end;
+    margin-bottom: 20px;
+}
+
+.precio-info span {
+    font-size: 12px;
+    font-weight: 600;
+    color: white;
+    background-color: red;
+    padding: 4px;
+    border-radius: 8px;
+    margin-left: 10px;
+}
+
+.precio-info p {
+    font-size: 18px;
+    font-weight: 400;
+    color: rgb(91, 90, 90);
+}
+
+.line {
+    height: 1px;
+    width: 650px;
+    margin: 20px 0;
+    background-color: black;
+}
+
+.box {
+    width: 600px;
+    height: 80px;
+    background-color: rgb(157, 217, 244);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+.box p {
+    font-size: 15px;
+    font-weight: 300;
+    margin-left: 20px;
+}
+
+.stock {
+    margin-bottom: 20px;
+    text-align: left;
+    font-weight: 900;
+}
+
+.verde {
+    color: rgb(29, 167, 29);
+}
+
+.rojo {
+    color: red;
+}
+
+.amarillo {
+    color: rgb(196, 196, 20);
+}
+
+.naranja {
+    color: orange;
+}
+
+/* Quita las flechas por defecto de Chrome, Safari, Edge y Firefox */
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type=number] {
+    // -moz-appearance: textfield;
+    /* Para Firefox */
+    border: none;
+    text-align: center;
+    width: 40px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.buttons .btn {
+    width: 300px;
+    height: 50px;
+}
+
+.buttons .green {
+    background-color: green;
+}
+
+.box-charter {
+    width: 650px;
+    border: 1px solid black;
+    border-radius: 12px;
+    margin-top: 30px;
+    padding: 30px;
+}
+
+.box-charter h3 {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.box-charter ul {
+    list-style: none;
+    line-height: 1.8;
+}
+
+.box-charter li span {
+    color: #3d3d3d;
+    margin-left: 10px;
+    font-size: 14px;
+}
+
+.box-charter li::marker {
+    content: '✔';
+    margin-right: 8px;
+    color: #2ecc71;
+    font-size: 17px;
+}
+
+.specs-list {
+    max-width: 600px;
+    font-family: sans-serif;
+}
+
+.row {
+    display: flex;
+    /* Alinea nombre y valor en la misma línea */
+    justify-content: space-between;
+    /* Envía el valor al extremo derecho */
+    padding-top: 20px;
+    padding-bottom: 5px;
+    /* Da el interlineado/aire que pedías */
+    border-bottom: 1px solid #eee;
+    /* La línea gris sutil de la imagen */
+    font-size: 14px;
+}
+
+dt {
+    color: #555;
+    /* Color gris para la etiqueta */
+}
+
+dd {
+    font-weight: 500;
+    /* El valor resaltado en negrita */
+    margin: 0;
+    /* Quita el margen por defecto de la etiqueta dd */
+}
+
+.back {
+    width: 160px;
+    padding: 5px 0;
+    margin-left: 20px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.back:hover {
+    background-color: #eae8e8;
+    border-radius: 8px;
+}
+
+.back a {
+    list-style: none;
+    color: black;
+    font-size: 13px;
+    font-weight: 500;
+}

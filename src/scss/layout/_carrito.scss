@@ -1,0 +1,301 @@
+.container-car {
+    padding: 40px;
+}
+
+.container-car h1 {
+    font-size: 30px;
+}
+
+.content-produc {
+    padding: 30px;
+}
+
+section.productos-car {
+    width: 750px;
+    border: 1px solid rgb(203, 200, 200);
+    padding: 20px;
+    margin: 20px auto;
+    background-color: white;
+    border-radius: 12px;
+}
+
+.productos-car .dos {
+    justify-content: space-between;
+}
+
+.car-i h2,
+i {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 40px;
+}
+
+.car-i i {
+    color: rgb(0, 98, 245);
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+.dos input {
+    color: rgb(0, 0, 0);
+    border: none;
+    background-color: white;
+    padding: 5px 10px;
+    font-weight: 500;
+}
+
+.dos input:hover {
+    background-color: rgb(250, 216, 216);
+    border-radius: 8px;
+}
+
+.content-produc {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin: 20px auto;
+    padding: 0;
+}
+
+.content-produc img {
+    width: 120px;
+    height: 120px;
+    border-radius: 12px;
+}
+
+.content-info {
+    text-align: left;
+    width: 400px;
+}
+
+.content-info p {
+    font-size: 18px;
+    font-weight: 300;
+    color: rgb(59, 59, 59);
+}
+
+.precio-uni {
+    text-align: right;
+}
+
+.precio-uni p {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.precio-uni span {
+    font-weight: 300;
+    font-size: 13px;
+}
+
+.factura {
+    width: 600px;
+    border: 1px solid rgb(203, 200, 200);
+    padding: 20px;
+    margin: 20px auto;
+    background-color: white;
+    border-radius: 12px;
+}
+
+.separacion {
+    margin-top: 40px;
+}
+
+.dos {
+    display: flex;
+    justify-content: space-between;
+}
+
+.dos-h2 h2 {
+    margin: 0 auto;
+}
+
+.total {
+    margin-bottom: 30px;
+}
+
+.total .dos p {
+    color: rgb(64, 63, 63);
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.dos span {
+    color: green;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.linea {
+    width: 100%;
+    height: 1px;
+    background-color: rgb(226, 224, 224);
+    margin-bottom: 20px;
+}
+
+.factura h1 {
+    font-size: 20px;
+}
+
+.green {
+    background-color: rgb(4, 178, 4);
+    height: 50px;
+}
+
+.green a {
+    color: white;
+}
+
+.box-t {
+    list-style: none;
+    line-height: 1.8;
+    margin-left: 20px;
+    margin-top: 40px;
+}
+
+.box-t li span {
+    color: #3d3d3d;
+    margin-left: 10px;
+    font-size: 13px;
+}
+
+.box-t li::marker {
+    margin-right: 8px;
+    color: #2ecc71;
+    font-size: 17px;
+}
+
+.carrito-vacio {
+    margin: 60px auto;
+    width: 450px;
+    height: 450px;
+    border: 1px solid rgb(203, 200, 200);
+    border-radius: 12px;
+    text-align: center;
+    padding: 30px;
+}
+
+.carrito-vacio i {
+    font-size: 100px;
+    color: rgb(146, 146, 146);
+    margin-bottom: 50px;
+}
+
+.carrito-vacio h1 {
+    font-size: 22px;
+    margin-bottom: 50px;
+}
+
+.carrito-vacio p {
+    font-size: 14px;
+    margin-bottom: 60px;
+    color: rgb(78, 78, 78);
+}
+
+.btn-cari {
+    width: 120px;
+}
+
+.btn-cari button a {
+    color: white;
+}
+
+.cen {
+    margin-left: 130px;
+}
+
+.resumen img {
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    margin-left: 0;
+}
+
+.resumen h3 {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.resumen p {
+    font-size: 18px;
+    text-align: left;
+}
+
+
+.formulario {
+    width: 100%;
+    height: 390px;
+}
+
+.formulario .dos-form input {
+    background-color: #e4e2e2;
+    border: none;
+    border-radius: 8px;
+    width: 330px;
+    height: 35px;
+}
+
+.dos-form {
+    margin-bottom: 15px;
+    gap: 15px;
+}
+
+.input-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.uno-form {
+    margin-bottom: 15px;
+}
+
+.uno-form input {
+    width: 100%;
+    background-color: #e4e2e2;
+    border: none;
+    border-radius: 8px;
+    height: 35px;
+}
+
+.formulario label {
+    font-size: 14px;
+}
+
+.tarjeta-alerta {
+    position: fixed;
+    /* Flota respecto a la ventana */
+    top: 20px;
+    /* Distancia desde arriba */
+    right: 20px;
+    /* Distancia desde la derecha */
+    z-index: 9999;
+    /* Por encima de cualquier otro elemento */
+
+    /* Estilos visuales */
+    background-color: #333;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 5px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    font-family: sans-serif;
+    display: block;
+    /* Asegura que se vea como bloque */
+}
+
+.boton-form {
+    width: 300px;
+    margin: 0 auto;
+}
+
+.alerta {
+    width: 700px;
+    height: 30px;
+    text-align: center;
+    padding-top: 4px;
+    margin: 10px auto;
+    border: solid 1px rgb(255, 0, 0);
+    font-weight: 500;
+    background-color: rgb(249, 223, 223);
+    color: rgb(63, 60, 60);
+}

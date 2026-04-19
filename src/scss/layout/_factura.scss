@@ -1,0 +1,162 @@
+.factura-card {
+    background: #fff;
+    max-width: 800px;
+    margin: 0 auto;
+    margin-top: 30px;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo-factura {
+    width: 300px;
+    height: 50px;
+    display: flex;
+    color: blue;
+    font-weight: bold;
+    font-size: 35px;
+    margin: 10px auto;
+}
+
+.logo-factura i {
+    font-size: 35px;
+}
+
+.info-tienda {
+    text-align: right;
+    font-size: 0.9em;
+    color: #555;
+}
+
+/* Tabla de productos */
+.cliente-p table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.fila-total {
+    border: none;
+    box-shadow: 0 0 0 transparent;
+}
+
+.fila-total:hover {
+    box-shadow: 0 0 0 transparent;
+    border: none;
+    background-color: transparent;
+}
+
+.cliente-p th {
+    background-color: #0080ff;
+    text-align: left;
+    padding: 12px;
+    border-bottom: 2px solid #eee;
+    color: white;
+}
+
+.cliente-p td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Totales */
+.totales {
+    font-weight: 600;
+    border: none;
+    background-color: transparent;
+
+}
+
+
+.total-final {
+    color: #2c3e50;
+}
+
+/* Botón de descarga */
+.btn-container {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.btn-descargar {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+    height: 50px;
+}
+
+.btn-descargar:hover {
+    background-color: #2980b9;
+}
+
+/* Ocultar botón al generar PDF */
+@media print {
+    .btn-container {
+        display: none;
+    }
+}
+
+.logo-f {
+    display: flex;
+    gap: 5px;
+    font-weight: 600;
+    color: white;
+    font-size: 20px;
+    width: 200px;
+}
+
+.logo-f i {
+    font-size: 30px;
+}
+
+.contenedor-cliente {
+    font-family: Arial, sans-serif;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 100%;
+}
+
+/* Encabezado azul oscuro */
+.encabezado {
+    background-color: #003a4d;
+    /* Azul petróleo de la imagen */
+    color: white;
+    text-align: center;
+    padding: 8px;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+/* Rejilla para los datos (2 columnas) */
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    /* Divide en dos columnas iguales */
+    padding: 15px 20px;
+    gap: 10px;
+    /* Espacio entre filas y columnas */
+    background-color: #fff;
+}
+
+/* Estilo para cada grupo de etiqueta: valor */
+.dato {
+    display: flex;
+    font-size: 0.9rem;
+}
+
+.etiqueta {
+    font-weight: normal;
+    color: #333;
+    width: 80px;
+    /* Ancho fijo para alinear los valores */
+}
+
+.valor {
+    color: #000;
+}

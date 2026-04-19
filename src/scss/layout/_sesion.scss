@@ -1,0 +1,107 @@
+.section {
+    margin: 70px auto;
+    width: 350px;
+    height: auto;
+    border-radius: 8px;
+    padding: 30px;
+    text-align: center;
+    border: solid 1px rgb(225, 224, 224);
+}
+
+.img-perfil {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgb(203, 207, 254);
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.img-perfil i {
+    font-size: 45px;
+    color: rgb(0, 17, 254);
+    margin-bottom: 0;
+}
+
+.sesion p {
+    color: rgb(81, 80, 80);
+    font-size: 15px;
+    margin-bottom: 50px;
+}
+
+.sesion input {
+    display: block;
+    width: 100%;
+    height: 35px;
+    background-color: rgb(245, 242, 242);
+    margin: 0 auto;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 10px;
+    padding-left: 10px;
+}
+
+.sesion label {
+    display: flex;
+    justify-content: left;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.sesion a {
+    font-size: 13px;
+    display: flex;
+    justify-content: right;
+    color: blue;
+}
+
+.sesion a:hover {
+    text-decoration: underline;
+}
+
+.separador {
+    display: flex;
+    align-items: center;
+    /* Centra verticalmente el círculo */
+    text-align: center;
+    color: #8e8e93;
+    /* Color gris de la línea y el círculo */
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+
+.separador::before,
+.separador::after {
+    content: "";
+    flex: 1;
+    /* Hace que las líneas ocupen todo el espacio disponible */
+    height: 1px;
+    /* Grosor de la línea */
+    background: #d1d1d6;
+    /* Color de la línea */
+}
+
+.circulo {
+    margin: 0 10px;
+    /* Espacio entre el círculo y las líneas */
+    font-family: sans-serif;
+    font-size: 14px;
+}
+
+.regis {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.regis a {
+    font-size: 15px;
+}
+
+.dos {
+    display: flex;
+    gap: 15px;
+}

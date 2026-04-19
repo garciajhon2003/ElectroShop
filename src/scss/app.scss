@@ -1,0 +1,16 @@
+/*@import 'base/normalize';
+@import 'base/variables';
+@import 'base/mixins';*/
+//@import 'base/globales';
+//@import 'base/botones';
+@use 'base/botones';
+
+/** UI **/
+@use 'layout/header';
+@use 'layout/producto';
+@use 'layout/productos';
+@use 'layout/carrito';
+@use 'layout/filtros';
+@use 'layout/sesion';
+@use 'layout/dashboard';
+@use 'layout/factura';

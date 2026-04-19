@@ -1,0 +1,328 @@
+.fff {
+    background-color: #f2f2f2;
+}
+
+.content-dash {
+    display: flex;
+}
+
+.dash-content {
+    padding: 30px;
+    width: auto;
+}
+
+.dash-content h2 {
+    margin-bottom: 30px;
+}
+
+.dashboard-container {
+    width: 250px;
+    flex-shrink: 0;
+    height: 100vh;
+    background-color: rgb(0, 68, 255);
+    margin-top: -70px;
+}
+
+.head-dash {
+    display: flex;
+    align-items: center;
+    margin-left: 250px;
+    width: 80%;
+    background-color: white;
+    height: 70px;
+}
+
+.sidebar {
+    width: 100%;
+}
+
+.sidebar ul {
+    width: 90%;
+}
+
+.sidebar ul li {
+    width: 100%;
+    list-style: none;
+    font-size: 15px;
+    height: 50px;
+    margin-left: 10px;
+    padding-top: 12px;
+    border-radius: 12px;
+}
+
+.sidebar ul li:hover {
+    background-color: rgb(36, 120, 229);
+    width: 100%;
+}
+
+.sidebar ul li a {
+    color: white;
+    font-weight: 600;
+    padding-left: 10px;
+}
+
+.sidebar ul li a i {
+    margin-right: 10px;
+    font-size: 20px;
+    font-weight: 900;
+}
+
+.perfil-dashboard {
+    display: flex;
+    font-weight: 500;
+    align-items: center;
+    margin: 20px 10px;
+}
+
+.perfil-dashboard h2 {
+    font-size: 18px;
+}
+
+.perfil-dashboard p {
+    font-size: 14px;
+}
+
+.img-dash i {
+    font-size: 60px;
+    border-radius: 50%;
+    color: white;
+}
+
+.text-dash {
+    margin-left: 10px;
+    color: white;
+}
+
+.logo-admin {
+    height: 60px;
+    padding-top: 15px;
+    width: 80%;
+    padding-left: 15px;
+    margin-bottom: solid 1px rgb(99, 99, 99);
+}
+
+.logo-admin i {
+    margin-right: 10px;
+}
+
+.total-dash {
+    background-color: #ffffff;
+    border-radius: 16px;
+    /* Esquinas redondeadas suaves */
+    padding: 24px;
+    width: 950px;
+    height: 350px;
+    /* Ajusta según necesites */
+
+    /* Box Shadow: Horizontal, Vertical, Difuminado, Extensión, Color */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05),
+        0 1px 2px rgba(0, 0, 0, 0.1);
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.content .crud-section {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    margin: 10px;
+    width: auto;
+}
+
+.crud-section td img {
+    width: 60px;
+    height: 60px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 20px;
+}
+
+tr {
+    box-shadow: 0 4px 4px -6px rgba(0, 0, 0, 0.5);
+}
+
+tr:hover {
+    background-color: #f7f5f5;
+}
+
+th {
+    background: #e9eaeb;
+    font-size: 0.85rem;
+}
+
+.boton-dash {
+    width: 150px;
+    height: 40px;
+}
+
+.btn-ds {
+    margin-top: 0;
+    height: 40px;
+}
+
+.nav-dash {
+    display: flex;
+    gap: 20px;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+
+/* Contenedor azul de fondo */
+.header-search-nav {
+    width: 450px;
+    margin-left: 10px;
+}
+
+/* Caja de la barra de búsqueda */
+.search-container-nav {
+    background-color: rgb(0, 21, 255, 0.1);
+    /* Blanco semitransparente */
+    border: 1px solid rgba(0, 81, 255);
+    /* Borde blanco fino */
+    /* Bordes redondeados */
+    display: flex;
+    border-radius: 10px;
+    align-items: center;
+    width: 100%;
+    max-width: 600px;
+    height: 40px;
+}
+
+/* Icono de lupa (usando un carácter o imagen) */
+.search-icon-nav {
+    color: #434547;
+    font-size: 18px;
+    padding: 5px 0;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-bottom: 0;
+    height: 40px;
+}
+
+/* El campo de entrada de texto */
+.search-input-nav {
+    background: transparent;
+    border: none;
+    color: rgb(71, 71, 71);
+    font-size: 16px;
+    width: 100%;
+    outline: none;
+    /* Quita el borde azul al hacer clic */
+}
+
+/* Estilo del texto de sugerencia (placeholder) */
+.search-input-nav::placeholder {
+    color: rgb(62, 62, 62);
+    padding-left: 5px;
+}
+
+.btn-edit {
+    background-color: rgb(0, 103, 0);
+}
+
+.btn-delete {
+    background-color: red;
+}
+
+.content-card-dash {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: left;
+}
+
+.cate-card {
+    width: 300px;
+    height: 300px;
+}
+
+.card-dash {
+    background-color: #ffffff;
+    border-radius: 16px;
+    /* Esquinas redondeadas suaves */
+    padding: 24px;
+    /* Ajusta según necesites */
+
+    /* Box Shadow: Horizontal, Vertical, Difuminado, Extensión, Color */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05),
+        0 1px 2px rgba(0, 0, 0, 0.1);
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-dash i {
+    font-size: 40px;
+    color: blue;
+    margin-bottom: 40px;
+}
+
+.card-dash h3 {
+    font-weight: 500;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.card-dash p {
+    font-size: 15px;
+    color: #434547;
+
+}
+
+.card-dash .range-precio {
+    color: black;
+    margin-top: 10px;
+}
+
+.card-dash span {
+    font-size: 12px;
+    color: #747575;
+}
+
+.line-dash {
+    width: 95%;
+    height: 1px;
+    background-color: #d5d8dc;
+    margin: 20px auto;
+}
+
+.total-dash i {
+    font-size: 60px;
+    color: rgb(26, 190, 26);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.total-dash span {
+    font-size: 60px;
+    color: rgb(26, 190, 26);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.total-dash h2,
+p {
+    text-align: center;
+    align-items: center;
+}
+
+.total-dash h2 {
+    font-size: 40px;
+    margin-top: 30px;
+}
+
+.total-dash p {
+    font-size: 15px;
+}
